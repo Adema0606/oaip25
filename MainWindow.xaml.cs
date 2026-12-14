@@ -21,15 +21,14 @@ namespace oaip24
             InitializeComponent();
             FillTestData();
         }
-        private void FillTestData() // ??
+        private void FillTestData()
         {
-            //клиент
             Client client = new Client();
             client.Login = "client";
             client.Password = "123";
             client.Name = "Полина Чельцова";
             accounts.Add(client);
-            //сотрудник
+
             Employee employee = new Employee();
             employee.Login = "admin";
             employee.Password = "123";
@@ -39,26 +38,19 @@ namespace oaip24
             employee.Position = "Библиотекарь";
             accounts.Add(employee);
 
-            //книги
-            Book b1 = new Book();
-            b1.Title = "Война и мир";
-            b1.Author = "Л. Толстой";
-            b1.Year = 1869;
-            b1.Genre = "Роман";
-            BookRepository.Books.Add(b1);
-            Book b2 = new Book();
-            b2.Title = "Преступление и наказание";
-            b2.Author = "Ф. Достоевский";
-            b2.Year = 1866;
-            b2.Genre = "Роман";
-            BookRepository.Books.Add(b2);
-            Book b3 = new Book();
-            b3.Title = "Мастер и Маргорита";
-            b3.Author = "M. Булгаков";
-            b3.Year = 1967;
-            b3.Genre = "Роман";
-            BookRepository.Books.Add(b3);
+            BookRepository.LoadFromFile();
 
+            if (BookRepository.Books.Count == 0)
+            {
+                Book b1 = new Book { Title = "Война и мир", Author = "Л. Толстой", Year = 1869, Genre = "Роман" };
+                Book b2 = new Book { Title = "Преступление и наказание", Author = "Ф. Достоевский", Year = 1866, Genre = "Роман" };
+                Book b3 = new Book { Title = "Мастер и Маргарита", Author = "М. Булгаков", Year = 1967, Genre = "Роман" };
+
+                BookRepository.Books.Add(b1);
+                BookRepository.Books.Add(b2);
+                BookRepository.Books.Add(b3);
+                BookRepository.SaveToFile();
+            }
         }
 
         private void LoginButton_Click(object sender, RoutedEventArgs e)

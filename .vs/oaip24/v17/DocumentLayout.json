@@ -3,6 +3,42 @@
   "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\oaip24\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|c:\\users\\admin\\source\\repos\\oaip24\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|solutionrelative:fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|c:\\users\\admin\\source\\repos\\oaip24\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|c:\\users\\admin\\source\\repos\\oaip24\\bookeditorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|solutionrelative:bookeditorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|c:\\users\\admin\\source\\repos\\oaip24\\bookeditorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|solutionrelative:bookeditorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|c:\\users\\admin\\source\\repos\\oaip24\\models\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|solutionrelative:models\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|c:\\users\\admin\\source\\repos\\oaip24\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|solutionrelative:models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|c:\\users\\admin\\source\\repos\\oaip24\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|c:\\users\\admin\\source\\repos\\oaip24\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|solutionrelative:models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|c:\\users\\admin\\source\\repos\\oaip24\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|solutionrelative:models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|c:\\users\\admin\\source\\repos\\oaip24\\clientwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|solutionrelative:clientwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -19,36 +55,8 @@
       "RelativeMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|solutionrelative:employeewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|c:\\users\\admin\\source\\repos\\oaip24\\bookeditorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|solutionrelative:bookeditorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|c:\\users\\admin\\source\\repos\\oaip24\\bookeditorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|solutionrelative:bookeditorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|c:\\users\\admin\\source\\repos\\oaip24\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|c:\\users\\admin\\source\\repos\\oaip24\\models\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|solutionrelative:models\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|c:\\users\\admin\\source\\repos\\oaip24\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|solutionrelative:models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|c:\\users\\admin\\source\\repos\\oaip24\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|solutionrelative:models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|c:\\users\\admin\\source\\repos\\oaip24\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|solutionrelative:models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|c:\\users\\admin\\source\\repos\\oaip24\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|solutionrelative:models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|c:\\users\\admin\\source\\repos\\oaip24\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -57,20 +65,16 @@
     {
       "AbsoluteMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|c:\\users\\admin\\source\\repos\\oaip24\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|c:\\users\\admin\\source\\repos\\oaip24\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9E3B50C7-8F26-475C-8905-C78082384FE0}|oaip24.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
-      "VerticalTabListWidth": 256,
+      "VerticalTabListWidth": 271,
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -78,45 +82,55 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
+              "Title": "FileService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\oaip24\\FileService.cs",
+              "RelativeDocumentMoniker": "FileService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\oaip24\\FileService.cs",
+              "RelativeToolTip": "FileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T07:06:37.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "BookEditorWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\oaip24\\BookEditorWindow.xaml.cs",
               "RelativeDocumentMoniker": "BookEditorWindow.xaml.cs",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\oaip24\\BookEditorWindow.xaml.cs",
               "RelativeToolTip": "BookEditorWindow.xaml.cs",
-              "ViewState": "AgIAACwAAAAAAAAAAAAgwFwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwGEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T12:56:44.769Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T12:56:44.769Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 3,
               "Title": "BookEditorWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\oaip24\\BookEditorWindow.xaml",
               "RelativeDocumentMoniker": "BookEditorWindow.xaml",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\oaip24\\BookEditorWindow.xaml",
               "RelativeToolTip": "BookEditorWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-10T12:53:06.795Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T12:53:06.795Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 4,
               "Title": "BookRepository.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\oaip24\\Models\\BookRepository.cs",
               "RelativeDocumentMoniker": "Models\\BookRepository.cs",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\oaip24\\Models\\BookRepository.cs",
               "RelativeToolTip": "Models\\BookRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T12:45:06.876Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T12:45:06.876Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 11,
               "Title": "EmployeeWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\oaip24\\EmployeeWindow.xaml.cs",
               "RelativeDocumentMoniker": "EmployeeWindow.xaml.cs",
@@ -124,12 +138,11 @@
               "RelativeToolTip": "EmployeeWindow.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T10:05:33.574Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T10:05:33.574Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 9,
               "Title": "ClientWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\oaip24\\ClientWindow.xaml.cs",
               "RelativeDocumentMoniker": "ClientWindow.xaml.cs",
@@ -137,36 +150,33 @@
               "RelativeToolTip": "ClientWindow.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T10:03:58.708Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T10:03:58.708Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 12,
               "Title": "EmployeeWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\oaip24\\EmployeeWindow.xaml",
               "RelativeDocumentMoniker": "EmployeeWindow.xaml",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\oaip24\\EmployeeWindow.xaml",
               "RelativeToolTip": "EmployeeWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-08T09:59:35.644Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T09:59:35.644Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 10,
               "Title": "ClientWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\oaip24\\ClientWindow.xaml",
               "RelativeDocumentMoniker": "ClientWindow.xaml",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\oaip24\\ClientWindow.xaml",
               "RelativeToolTip": "ClientWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-08T09:58:41.475Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T09:58:41.475Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "Book.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\oaip24\\Models\\Book.cs",
               "RelativeDocumentMoniker": "Models\\Book.cs",
@@ -178,7 +188,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 14,
               "Title": "Employee.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\oaip24\\Models\\Employee.cs",
               "RelativeDocumentMoniker": "Models\\Employee.cs",
@@ -190,7 +200,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 5,
               "Title": "Client.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\oaip24\\Models\\Client.cs",
               "RelativeDocumentMoniker": "Models\\Client.cs",
@@ -202,7 +212,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 7,
               "Title": "Department.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\oaip24\\Models\\Department.cs",
               "RelativeDocumentMoniker": "Models\\Department.cs",
@@ -214,7 +224,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 6,
               "Title": "User.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\oaip24\\Models\\User.cs",
               "RelativeDocumentMoniker": "Models\\User.cs",
@@ -232,14 +242,13 @@
               "RelativeDocumentMoniker": "Models\\Account.cs",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\oaip24\\Models\\Account.cs",
               "RelativeToolTip": "Models\\Account.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T08:48:15.726Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T08:48:15.726Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 15,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\oaip24\\MainWindow.xaml",
               "RelativeDocumentMoniker": "MainWindow.xaml",
@@ -250,16 +259,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 1,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\oaip24\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "MainWindow.xaml.cs",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\oaip24\\MainWindow.xaml.cs",
               "RelativeToolTip": "MainWindow.xaml.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAYwCgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAqwDcAAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T07:37:39.605Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T07:37:39.605Z"
             }
           ]
         }

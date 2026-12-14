@@ -5,11 +5,20 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace oaip24.Models
-{
-    //cтатический класс для хранения книг
-    public static class BookRepository
+{   public static class BookRepository
     {
-        //список книг для всего приложения
         public static List<Book> Books = new List<Book>();
+        private static FileService fileService = new FileService();
+
+        public static void SaveToFile()
+        {
+            fileService.SaveBooks(Books);
+        }
+
+        public static void LoadFromFile()
+        {
+            Books = fileService.LoadBooks();
+        }
     }
 }
+
