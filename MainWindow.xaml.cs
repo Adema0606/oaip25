@@ -9,34 +9,41 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 using System.Collections.Generic;
-using oaip24.Models; 
+using oaip24.Models;
+
 namespace oaip24
 {
     public partial class MainWindow : Window
     {
-        private List<Account> accounts = new List<Account>(); //список всех аккаунтов те клиенты и сотрудники
-        //public static List<Book> Books = new List<Book>();  // список книг общий  те доступен и другим окнам
         public MainWindow()
         {
             InitializeComponent();
             FillTestData();
         }
+
         private void FillTestData()
         {
-            Client client = new Client();
-            client.Login = "client";
-            client.Password = "123";
-            client.Name = "Полина Чельцова";
-            accounts.Add(client);
+            AccountRepository.LoadFromFile();
 
-            Employee employee = new Employee();
-            employee.Login = "admin";
-            employee.Password = "123";
-            employee.Name = "Тажбалеева Адема";
-            employee.Department = new Department();
-            employee.Department.Title = "Библиотека";
-            employee.Position = "Библиотекарь";
-            accounts.Add(employee);
+            if (AccountRepository.Accounts.Count == 0)
+            {
+                Client client = new Client();
+                client.Login = "client";
+                client.Password = "123";
+                client.Name = "Полина Чельцова";
+                AccountRepository.Accounts.Add(client);
+
+                Employee employee = new Employee();
+                employee.Login = "admin";
+                employee.Password = "123";
+                employee.Name = "Тажбалеева Адема";
+                employee.Department = new Department();
+                employee.Department.Title = "Библиотека";
+                employee.Position = "Библиотекарь";
+                AccountRepository.Accounts.Add(employee);
+
+                AccountRepository.SaveToFile();
+            }
 
             BookRepository.LoadFromFile();
 
@@ -55,17 +62,13 @@ namespace oaip24
 
         private void LoginButton_Click(object sender, RoutedEventArgs e)
         {
-            // берем текст 
             string login = LoginBox.Text;
-            string password = PasswordBox.Password; 
+            string password = PasswordBox.Password;
 
-            // перебираем всех пользователей
-            foreach (Account acc in accounts)
+            foreach (Account acc in AccountRepository.Accounts)
             {
-                // если логин и пароль совпали
                 if (acc.Login == login && acc.Password == password)
                 {
-                    // если это клиент то открываем окно клиента
                     if (acc is Client)
                     {
                         ClientWindow cw = new ClientWindow((Client)acc);
@@ -73,7 +76,6 @@ namespace oaip24
                         this.Close();
                         return;
                     }
-                    // если это сотрудник то открываем окно сотрудника
                     if (acc is Employee)
                     {
                         EmployeeWindow ew = new EmployeeWindow((Employee)acc);
@@ -83,11 +85,13 @@ namespace oaip24
                     }
                 }
             }
-
-            // если не нашли то  показываем ошибку
             MessageBox.Show("Неверный логин или пароль!");
         }
+
+        private void RegisterButton_Click(object sender, RoutedEventArgs e)
+        {
+            RegisterWindow rw = new RegisterWindow();
+            rw.ShowDialog();
+        }
     }
-
-
 }

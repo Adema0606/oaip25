@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("oaip24")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6dd36a4cc732d4935080e2f17e0be9a27098aafb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6787977254d253e9dfd74ee48bf05661cc5a6f0a")]
 [assembly: System.Reflection.AssemblyProductAttribute("oaip24")]
 [assembly: System.Reflection.AssemblyTitleAttribute("oaip24")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

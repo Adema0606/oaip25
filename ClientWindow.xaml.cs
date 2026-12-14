@@ -15,28 +15,40 @@ using System.Windows.Shapes;
 
 namespace oaip24
 {
-        public partial class ClientWindow : Window
+    public partial class ClientWindow : Window
+    {
+        private Client currentClient;
+
+        public ClientWindow(Client client)
         {
-            public ClientWindow(Client client)
-            {
-                InitializeComponent();
-                // приветствие
-                WelcomeText.Text = "Здравствуйте, " + client.Name + "!";
-                LoadBooks();
-            }
+            InitializeComponent();
+            currentClient = client;
+            WelcomeText.Text = "Здравствуйте, " + client.Name + "!";
+            LoadBooks();
+        }
 
-            // метод для загрузки списка книг
-            private void LoadBooks()
-            {
-                BooksList.ItemsSource = null;
-                BooksList.ItemsSource = BookRepository.Books; //книги из статического класса
-            }
+        private void LoadBooks()
+        {
+            BooksList.ItemsSource = null;
+            BooksList.ItemsSource = BookRepository.Books;
+        }
 
-            // обработчик нажатия на кнопку
-            private void Refresh_Click(object sender, RoutedEventArgs e)
+        private void Refresh_Click(object sender, RoutedEventArgs e)
+        {
+            LoadBooks();
+            MessageBox.Show("Ассортимент обновлен!");
+        }
+
+        private void ChangePassword_Click(object sender, RoutedEventArgs e)
+        {
+            string newPassword = Microsoft.VisualBasic.Interaction.InputBox("Введите новый пароль:", "Смена пароля", "");
+
+            if (!string.IsNullOrWhiteSpace(newPassword))
             {
-                LoadBooks(); // обновляем список
-                MessageBox.Show("Ассортимент обновлен!");
+                currentClient.Password = newPassword;
+                AccountRepository.SaveToFile();
+                MessageBox.Show("Пароль успешно изменен!");
             }
         }
     }
+}

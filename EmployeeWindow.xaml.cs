@@ -17,23 +17,34 @@ namespace oaip24
 {
     public partial class EmployeeWindow : Window
     {
+        private Employee currentEmployee;
+
         public EmployeeWindow(Employee employee)
         {
             InitializeComponent();
-
-
-            WelcomeText.Text = "Сотрудник: " + employee.Name + "  и Отдел: " + employee.Department.Title;
-
-
+            currentEmployee = employee;
+            WelcomeText.Text = "Сотрудник: " + employee.Name + " | Отдел: " + employee.Department.Title;
             BooksGrid.ItemsSource = BookRepository.Books;
         }
+
         private void ManageBooks_Click(object sender, RoutedEventArgs e)
         {
             BookEditorWindow editor = new BookEditorWindow();
-            editor.ShowDialog(); // открываем окно редактирования
+            editor.ShowDialog();
+            BooksGrid.ItemsSource = null;
+            BooksGrid.ItemsSource = BookRepository.Books;
+        }
+
+        private void ChangePassword_Click(object sender, RoutedEventArgs e)
+        {
+            string newPassword = Microsoft.VisualBasic.Interaction.InputBox("Введите новый пароль:", "Смена пароля", "");
+
+            if (!string.IsNullOrWhiteSpace(newPassword))
+            {
+                currentEmployee.Password = newPassword;
+                AccountRepository.SaveToFile();
+                MessageBox.Show("Пароль успешно изменен!");
+            }
         }
     }
 }
-
-
-

@@ -10,11 +10,11 @@ none
 false
 TRACE;DEBUG;NET;NET9_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
 C:\Users\Admin\source\repos\oaip24\App.xaml
-4-1990444863
+51480091471
 
-17196993929
+20574474708
 200-524680408
-BookEditorWindow.xaml;ClientWindow.xaml;EmployeeWindow.xaml;MainWindow.xaml;
+BookEditorWindow.xaml;ClientWindow.xaml;EmployeeWindow.xaml;MainWindow.xaml;RegisterWindow.xaml;
 
-False
+True
 
